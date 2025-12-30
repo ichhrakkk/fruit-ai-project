@@ -1,0 +1,406 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #1e8449; /* vert élégant */
+}
+.logo-img {
+    height: 55px;      /* Ajuste la taille */
+    width: auto;
+
+
+}
+/* Navbar */
+.navbar {
+    position: fixed;   /* La barre reste en haut de l’écran */
+    top: 0;            /* Position en haut */
+    left: 0;
+    width: 100%;       /* Prend toute la largeur de l’écran */
+    height: 70px;      /* Hauteur de la barre */
+    background-color: #145730; 
+    display: flex;     /* Pour aligner logo et liens sur une ligne */
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;   
+    max-width: 2000px;
+    margin: auto;
+    padding: 15px 30px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Fond animé seulement pour la page check.html */
+body.check-page {
+    background: url('https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+    background-size: cover;
+    animation: backgroundMove 10s linear infinite;
+}
+
+/* Fond pour la page d'accueil */
+body.home-page {
+    background: none; /* ou ton image d'accueil */
+}
+
+
+
+/* LOGO HEADER */
+.logo-text {
+    font-size: 30px;              /* plus grand */
+    font-weight: 500;
+    letter-spacing: 2px;          /* espace entre lettres */
+    color: #ffffff;
+    text-transform: uppercase;
+    position: relative;
+}
+
+/* Ligne élégante sous le logo */
+.logo-text::after {
+    
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 60%;
+    height: 3px;
+    background-color: #2ecc71;
+    border-radius: 5px;
+}
+
+
+/* Menu */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+/* Boutons */
+.nav-link {
+    text-decoration: none;
+    color: #1e8449;
+    background-color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Hover bouton */
+.nav-link:hover {
+    background-color: #145a32;
+    color: #ffffff;
+}
+/* ===== HERO SECTION ===== */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: white;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1542838132-92c53300491e");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Contenu */
+.hero-details {
+    max-width: 600px;
+}
+
+/* TITRE */
+.hero-title {
+    font-size: 56px;
+    font-weight: 800;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+/* SOUS TITRE */
+.hero-subtitle {
+    font-size: 26px;
+    margin: 15px 0;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+/* TEXTE */
+.hero-text {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-top: 10px;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+/* BOUTONS */
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+/* STYLE DES BOUTONS */
+.btn {
+    padding: 14px 32px;
+    border-radius: 40px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Bouton Order */
+.btn-order {
+    background: #2ecc71;
+    color: white;
+}
+
+.btn-order:hover {
+    background: #27ae60;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+/* Bouton Contact */
+.btn-contact {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-contact:hover {
+    background: white;
+    color: #2ecc71;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== HERO SLIDER ===== */
+.hero-slider {
+    position: relative;
+    width: 100%;
+    height: 100vh;        
+    overflow: hidden;
+}
+
+/* SLIDE */
+.slide {
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    transform: scale(1.05);opacity: 0;
+    transition: opacity 0.4s ease, transform 0.5s ease;
+    will-change: opacity, transform;
+    position: absolute;
+    inset: 0;              /* top:0 right:0 bottom:0 left:0 */
+    background-size: cover;
+    background-position: center;
+
+}
+
+/* Images */
+.slide:nth-child(1) {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e");
+}
+
+.slide:nth-child(2) {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1567306226416-28f0efdc88ce");
+}
+
+.slide:nth-child(3) {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1540420773420-3366772f4999");
+}
+
+
+/* Slide actif */
+.slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* CONTENU */
+.slide-content {
+    color: white;
+    max-width: 600px;
+    animation: slideText 1.2s ease;
+}
+
+/* TITRES */
+.slide-content h1 {
+    font-size: 58px;
+    font-weight: 800;
+}
+
+.slide-content h2 {
+    font-size: 28px;
+    margin: 15px 0;
+    color: #d5f5e3;
+}
+
+.slide-content p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* BOUTONS */
+.slide-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+/* Animation texte */
+@keyframes slideText {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ÉTAT INITIAL (avant animation) */
+.slide-content h1,
+.slide-content h2,
+.slide-content p,
+.slide-buttons {
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+/* ANIMATION ACTIVE */
+.slide.active .slide-content h1 {
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.slide.active .slide-content h2 {
+    animation: fadeUp 0.8s ease forwards;
+    animation-delay: 0.2s;
+}
+
+.slide.active .slide-content p {
+    animation: fadeUp 0.8s ease forwards;
+    animation-delay: 0.4s;
+}
+
+.slide.active .slide-buttons {
+    animation: fadeUp 0.8s ease forwards;
+    animation-delay: 0.6s;
+}
+
+/* KEYFRAMES */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===== Background animé ===== */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+
+
+@keyframes backgroundMove {
+    0% {background-position: center top;}
+    50% {background-position: center center;}
+    100% {background-position: center top;}
+}
+
+/* ===== Overlay pour lisibilité ===== */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+input[type="file"] {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: floatBtn 3s ease-in-out infinite;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+/* Animation du bouton (légère oscillation) */
+@keyframes floatBtn {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+    button {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
+

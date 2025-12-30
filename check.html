@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Fruits & Vegetables</title>
+    <!-- Lien vers le CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<header> 
+    <nav class ="navbar"> 
+
+       <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/half.png" alt="Market Logo" class="logo-img">
+            </a>
+        </div>
+        </header>
+
+         <ul class ="nav-menu">
+            <li class = "nav-item">
+                <a href="index.html" class="nav-link">Home</a>
+            </li>
+
+            <li class = "nav-item">
+                <a href="#" class ="nav-link"> Gallery</a>
+            </li>
+
+            <li class = "nav-item">
+                <a href="#" class ="nav-link"> Menu</a>
+            </li>
+
+            <li class = "nav-item">
+                <a href="#" class ="nav-link"> About</a>
+            </li>
+           
+            
+            <li class = "nav-item">
+                <a href="check.html" class ="nav-link"> Check Now </a>
+            </li>
+          </ul>
+ </nav>
+</header>
+
+
+
+<body class="check-page">
+    
+    
+    <div class="overlay">
+        <h1>Check if your fruit or vegetables are safe to eat!</h1>
+        <input type="file" id="fileInput">
+        <button id="checkBtn">Check Now</button>
+        <p id="resultText"></p>
+
+    
+        <!-- Container pour afficher l'image et le résultat -->
+        <div id="resultContainer" style="display:none; margin-top:20px; border:1px solid #ccc; padding:10px; width:300px; text-align:center;">
+            <img id="previewImage" src="" alt="Uploaded Image" style="max-width:100%; margin-bottom:10px;">
+            <p id="resultText" style="font-weight:bold;"></p>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
